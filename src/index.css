@@ -55,7 +55,7 @@
   }
 
   .card {
-    @apply bg-apple-card dark:bg-apple-card-card rounded-2xl shadow-apple;
+    @apply bg-apple-card dark:bg-apple-card-dark rounded-2xl shadow-apple;
   }
 
   .input {
